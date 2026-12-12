@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+data/dataset-resized/
+data/*.zip
+data/*.download
+outputs/
+*.pt
+*.pth
+*.joblib
+.DS_Store
