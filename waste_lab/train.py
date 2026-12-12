@@ -73,7 +73,7 @@ def main():
     p.add_argument('--batch-size', type=int, default=32)
     p.add_argument('--output', default='outputs/run')
     p.add_argument('--data-dir')
-    p.add_argument('--solutions', action='store_true', help='교사용 정답 사용 (기본: 학생 코드)')
+    p.add_argument('--solutions', action='store_true', help='공개 정답 구현 사용 (생략하면 직접 작성한 exercises.py 사용)')
     p.add_argument('--smoke', action='store_true', help='합성 데이터로 실행 경로만 점검')
     run(**vars(p.parse_args()))
 

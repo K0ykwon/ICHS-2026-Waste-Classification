@@ -1,4 +1,4 @@
-"""교사용 정답. 학생 기본 실행에서는 import하지 않습니다."""
+"""공개된 완성 예제. 누구나 --solutions 옵션으로 실행하거나 참고할 수 있습니다."""
 import numpy as np
 import torch
 from torch import nn

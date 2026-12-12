@@ -2,7 +2,7 @@
 
 TODO를 완성할 때 해당 raise NotImplementedError를 구현 코드로 교체하세요.
 입력의 shape에서 B는 사진 수, D는 특징 수, C는 클래스 수입니다.
-정답은 instructor/solutions.py에 따로 있으며 기본 실행에는 사용되지 않습니다.
+전체 정답과 풀이: docs/SOLUTIONS.md. 완성 코드 실행은 --solutions 옵션을 사용하세요.
 """
 import numpy as np
 import torch

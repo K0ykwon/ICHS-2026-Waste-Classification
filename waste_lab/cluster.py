@@ -24,7 +24,7 @@ def main():
     p.add_argument('--solutions', action='store_true'); p.add_argument('--data-dir')
     p.add_argument('--output', default='outputs/mog.json'); a = p.parse_args()
     if not 1 <= a.components <= 4:
-        p.error('수업에서는 components를 1~4로 지정하세요.')
+        p.error('이 실습에서는 components를 1~4로 지정하세요.')
     torch.set_num_threads(4); ex = exercises(a.solutions)
     c = torch.load(a.checkpoint, map_location='cpu', weights_only=True)
     if c['architecture'] == 'tiny_cnn' or c['smoke']:
